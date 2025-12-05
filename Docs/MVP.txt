@@ -1,0 +1,146 @@
+Product Feature Document (MVP Focus)
+Product Name: FlexFlow (or something similar, feel free to change)
+
+Elevator Pitch: FlexFlow is a unique workout planning and tracking app that allows users to build highly customized workout routines using a modular, "section-based" interface, akin to Google Colab. It automates timing and prompts, enabling users to focus purely on their workout.
+
+1. Core Features (MVP - Minimum Viable Product)
+
+Workout Creation (Colab-style Sections):
+
+Add Section: Users can add new sections to their workout plan.
+
+Section Types:
+
+Workout Exercise:
+
+Exercise Name (text input)
+
+Sets (number input)
+
+Reps (number input, or "AMRAP" for as many reps as possible)
+
+Duration (time input - e.g., 30s plank)
+
+Notes (text area for form tips, specific instructions)
+
+Rest:
+
+Duration (time input - e.g., 60s rest)
+
+Water Break:
+
+Duration (time input - e.g., 30s water break)
+
+Warm-up/Cool-down:
+
+Text description for instructions.
+
+Optional duration.
+
+Drag & Drop Reordering: Users can easily reorder sections within a workout.
+
+Duplicate Section: Quickly duplicate existing sections.
+
+Save/Load Workouts: Save created workout plans and load them for future use.
+
+Workout Execution & Timing:
+
+Start Workout: Initiate a saved workout plan.
+
+Automated Timer: Automatic countdown for each section (workout, rest, water break).
+
+Audio Cues/Notifications: Audible prompts for "next exercise," "rest," "workout complete," etc.
+
+Current/Next Section Display: Clear visual of the current section and what's coming next.
+
+Manual Skip/Pause: Ability to manually skip a section or pause the timer.
+
+Basic Workout Logging:
+
+Date/Time Stamped Logs: Automatically record when a workout was completed.
+
+Completed Workouts History: View a list of past completed workouts.
+
+2. Simple Additional Features (Phase 2 - Post-MVP)
+
+Exercise Library:
+
+Pre-defined Exercises: A basic library of common calisthenics and bodyweight exercises (e.g., Push-ups, Squats, Pull-ups, Planks) with short descriptions.
+
+Custom Exercise Creation: Users can add their own exercises with descriptions.
+
+Exercise Categories/Tags: Ability to tag exercises by muscle group, equipment needed (none, bar, rings), etc.
+
+Workout Progress Tracking:
+
+Personal Records (PRs): Track PRs for specific exercises (e.g., max push-ups in a set, longest plank hold).
+
+Volume Tracking: (For weighted exercises) Calculate total volume lifted.
+
+Simple Charts/Graphs: Visualize progress over time (e.g., number of workouts per week, improvement on specific exercises).
+
+Scheduled Workouts:
+
+Calendar Integration: Schedule workouts on a built-in calendar or integrate with device's calendar.
+
+Reminders: Push notifications for upcoming scheduled workouts.
+
+Template Workouts:
+
+Provide a few pre-built template workouts for different goals (e.g., "Beginner Full Body," "Advanced Core").
+
+Export/Share Workouts:
+
+Ability to export a workout plan as text or share it with friends (e.g., via a unique link).
+
+Dark Mode: A common and requested UI feature.
+
+3. Monetization Strategy
+
+Freemium Model:
+
+Free Tier:
+
+Limited number of saved custom workouts (e.g., 3-5).
+
+Basic workout execution and logging.
+
+Access to a limited exercise library.
+
+Premium Tier (Subscription):
+
+Pricing:
+
+Monthly: $0.99
+
+Yearly: $9.99
+
+Lifetime: $49.99
+
+Benefits:
+
+Unlimited saved custom workouts.
+
+Full access to the exercise library and custom exercise creation.
+
+Advanced progress tracking and analytics.
+
+Workout scheduling and reminders.
+
+Export/share workouts.
+
+No ads (if you decide to add any to the free version).
+
+Priority support.
+
+4. Technology Considerations (Given your background)
+
+Frontend: React/Next.js (Web/PWA for cross-platform) or React Native (for native mobile apps).
+
+Backend: Node.js (for simple API and database interactions).
+
+Database: A NoSQL database like MongoDB (flexible for workout structures) or PostgreSQL (if you prefer relational).
+
+State Management: Redux Toolkit or Zustand (for React).
+
+Styling: Tailwind CSS or Styled Components.

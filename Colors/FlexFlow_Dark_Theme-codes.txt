@@ -1,0 +1,11 @@
+Your selected colors:
+
+    Text: #f7f3f3 - rgb(247, 243, 243) - hsl(0, 20%, 96%)
+    Background: #0c0909 - rgb(12, 9, 9) - hsl(0, 14%, 4%)
+    Primary: #d10a00 - rgb(209, 10, 0) - hsl(3, 100%, 41%)
+    Secondary: #424d38 - rgb(66, 77, 56) - hsl(91, 16%, 26%)
+    Accent: #4f6d4f - rgb(79, 109, 79) - hsl(120, 16%, 37%)
+
+Realtime Colors link for selected colors: https://www.realtimecolors.com/?colors=f7f3f3-0c0909-d10a00-424d38-4f6d4f&fonts=Lexend-Lexend
+
+Thanks for using RealtimeColors.com!
